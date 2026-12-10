@@ -1,9 +1,9 @@
 # 🧰 Meridi Tools
 
-**A little toolbox with no ads, no sign-up and no uploads.**
+**A little toolbox with no ads, no sign-up and no uploads.**<br>
 広告なし・登録なし・通信なしの、小さな道具箱。アプリが有料になったり、広告だらけになったりして困った人のための道具を、少しずつ詰めていきます。
 
-Each tool was built from real-life experience, together with AI, through a lot of trial and error.
+Each tool was built from real-life experience, together with AI, through a lot of trial and error.<br>
 どの道具も、自分の実体験をもとに、AI と一緒に試行錯誤しながら作りました。
 
 👉 **[Open Meridi Tools](https://meridibrand.com/tools/)**
