@@ -3,6 +3,9 @@
 **A little toolbox with no ads, no sign-up and no uploads.**
 広告なし・登録なし・通信なしの、小さな道具箱。アプリが有料になったり、広告だらけになったりして困った人のための道具を、少しずつ詰めていきます。
 
+Each tool was built from real-life experience, together with AI, through a lot of trial and error.
+どの道具も、自分の実体験をもとに、AI と一緒に試行錯誤しながら作りました。
+
 👉 **[Open Meridi Tools](https://meridibrand.com/tools/)**
 
 ## Tools / 道具
@@ -14,9 +17,11 @@
 | 🎲 **TRPG Dice Roller** | Dice notation (2d6+3, 4d6kh3, 3d6!, 5d10>=8, 4dF), 3D rolling d6, live probability chart, Call of Cthulhu 7e skill rolls, D&D advantage / DC, ability scores, macros, history | [tools/dice](https://meridibrand.com/tools/dice/) |
 | 🔳 **QR Code Maker** | Direct QR codes that never expire — URL, text, Wi-Fi, contact, email, phone, SMS; colours, rounded dots, a 🐾 in the middle; PNG & SVG | [tools/qr](https://meridibrand.com/tools/qr/) |
 | 📍 **Photo Location Remover** | See GPS location, date, camera, owner name & serials hidden in photos, then remove them without losing quality — nothing is uploaded | [tools/photo](https://meridibrand.com/tools/photo/) |
+| 📇 **Punch** / 勤怠と時給計算 | Log shifts on a calendar (start / end / break, or total hours), overnight shifts, saved shift presets, plan → ✅ one-tap confirm, up to 8 workplaces, 32 currencies, 🇯🇵 Japan's legal premiums (night / overtime / holiday) or ✏️ your own rules, "if I keep working like this" outlook, ⚖️ compare with a new job offer, CSV | [tools/punch](https://meridibrand.com/tools/punch/) |
+| 📅 **Days** / 記念日・カウントダウン | 6 tabs — ⏳ Countdown, 💞 Anniversary (milestones & yearly), 🐾 Our pet (age in human years, rough guide), 🌈 Memorial days, 🔢 Days between (weekdays), 🎌 Japanese era, age & zodiac; 📅 .ics export with yearly / monthly repeats | [tools/days](https://meridibrand.com/tools/days/) |
 
 ## Privacy
-No ads, no sign-up, no tracking cookies. Nothing you type, paste or roll leaves your browser (a Split share link only goes to whoever you send it to — nothing is stored on a server). We only count page views with [GoatCounter](https://www.goatcounter.com/).
+No ads, no sign-up, no tracking cookies. Nothing you type, paste or roll leaves your browser (a Split share link only goes to whoever you send it to — nothing is stored on a server). Your records in Punch and Days are saved on this device only. We only count page views with [GoatCounter](https://www.goatcounter.com/).
 
 ## Feedback
 This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discussions](https://github.com/meridi-support/meridi-square/discussions) (日本語でも OK)
@@ -24,9 +29,42 @@ This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discu
 ☕ [Buy Me a Coffee](https://buymeacoffee.com/meridius)
 
 ## Other tools by Meridi Brand
-📅 [MeridiMeet](https://meridibrand.com/meet/) · 🐾 [MeridiLingo](https://meridibrand.com/lingo/) · 💻 [MeridiSync](https://meridistore.booth.pm/items/8790105) · 🌌 [MeridiStars](https://meridibrand.com/stars/) · 🪨 [MeridiGround](https://meridibrand.com/ground/) · 🌊 [MeridiDepths](https://meridibrand.com/depths/) · 🎮 [MeridiPlay](https://meridibrand.com/play/) · 🧮 [MeridiConvert](https://meridibrand.com/convert/)
+📅 [MeridiMeet](https://meridibrand.com/meet/) · 🐾 [MeridiLingo](https://meridibrand.com/lingo/) · 💻 [MeridiSync](https://meridibrand.com/sync/) · 🌌 [MeridiStars](https://meridibrand.com/stars/) · ☁️ [MeridiSkies](https://meridibrand.com/skies/) · 🪨 [MeridiGround](https://meridibrand.com/ground/) · 🌊 [MeridiDepths](https://meridibrand.com/depths/) · 🎮 [MeridiPlay](https://meridibrand.com/play/) · 🧮 [MeridiConvert](https://meridibrand.com/convert/)
 
 ## Changelog
+### 📝 README update — 2026-12-10
+- Added 📇 Punch and 📅 Days to the tool list (they were missing)
+- Added the v1.2.0 (Punch) and v1.3.0 (Days) changelog entries
+- The MeridiSync link now goes to meridibrand.com/sync/; added ☁️ MeridiSkies to "Other tools"
+- Privacy now says Punch and Days keep records on this device only
+- Added a line that each tool was built from real-life experience, together with AI
+
+### 🧰 v1.3.0 — 2026-11-27
+- 📅 Added tool #8: **Days v1.0.0** (`tools/days/`) — anniversaries & countdowns
+  - 6 tabs: ⏳ Countdown · 💞 Anniversary · 🐾 Our pet · 🌈 Memorial days · 🔢 Days between · 🎌 Era, age & zodiac
+  - ⏳ Countdown shows hours and minutes when you add a time
+  - 💞 Anniversary: day count, milestones (100 / 500 / 1,000 days…), yearly anniversaries, 8 name buttons, "⏳ Coming soon" within 14 days
+  - 🐾 Our pet: gotcha day or birthday, 9 kinds of animals, age in human years for cats and dogs (rough guide)
+  - 🌈 Memorial days: a calm, non-celebratory design; monthly days fall on the last day of shorter months
+  - 🔢 Days between: weekdays count, option to include the first day
+  - 🎌 Japanese era (元年 for the first year), age and zodiac
+  - 📅 .ics export with yearly / monthly repeats; cards saved on this device only; #countdown etc. opens a tab directly; remembers the last tab
+- Menu: Days card and a news line added; page title now includes 記念日; description now mentions Days
+
+### 🧰 v1.2.0 — 2026-11-24
+- 📇 Added tool #7: **Punch v1.0.0** (`tools/punch/`) — timecard & wage calculator
+  - 🗓 Log shifts on a calendar: 🕐 start / end / break or ⏱ total hours (incl. night), overnight shifts
+  - ⭐ Up to 8 saved shift presets; select many days at once (Ctrl / Shift / ☑ button), skip weekends
+  - 📅 Planned shifts → ✅ one tap to confirm when you finish work
+  - 🏢 Up to 8 workplaces, each with its own name, wage and colour
+  - 💱 32 currencies; 🇯🇵 JPY 900–3,000 in 50-yen steps or your own amount
+  - 🇯🇵 JP mode: Japan's legal minimum premiums (night 22:00–05:00 25%, overtime over 8h/day 25%, over 60h/month 50%, legal holiday 35%) / ✏️ Custom mode: your own rules
+  - 📈 "If I keep working like this" (1 / 3 / 6 / 12 months) and ⚖️ compare with a new job offer
+  - 🔰 Sample month, ⬇ CSV (no garbled text in Excel), Japanese / English, light / dark
+  - Gross amounts only (before tax, insurance and allowances)
+- Fixed: the news panel heading and the bottom version label still said v1.0.0
+- Changed: page description now mentions Punch
+
 ### 🧰 v1.1.0 — 2026-11-17
 - 💸 Added tool #6: **Split Bill & Tip v1.0.0** (`tools/split/`)
   - ⚡ Quick split: amount ÷ people, with an option to skip the organizer
