@@ -19,9 +19,10 @@ Each tool was built from real-life experience, together with AI, through a lot o
 | 📍 **Photo Location Remover** | See GPS location, date, camera, owner name & serials hidden in photos, then remove them without losing quality — nothing is uploaded | [tools/photo](https://meridibrand.com/tools/photo/) |
 | 📇 **Punch** / 勤怠と時給計算 | Log shifts on a calendar (start / end / break, or total hours), overnight shifts, saved shift presets, plan → ✅ one-tap confirm, up to 8 workplaces, 32 currencies, 🇯🇵 Japan's legal premiums (night / overtime / holiday) or ✏️ your own rules, "if I keep working like this" outlook, ⚖️ compare with a new job offer, CSV | [tools/punch](https://meridibrand.com/tools/punch/) |
 | 📅 **Days** / 記念日・カウントダウン | 6 tabs — ⏳ Countdown, 💞 Anniversary (milestones & yearly), 🐾 Our pet (age in human years, rough guide), 🌈 Memorial days, 🔢 Days between (weekdays), 🎌 Japanese era, age & zodiac; 📅 .ics export with yearly / monthly repeats | [tools/days](https://meridibrand.com/tools/days/) |
+| 🌤 **Forecast** / 手元のお金の見通し | Your payments and the money you'll have left, like a weather forecast — several payees at once, the month everything is paid off, a red line you want to keep, savings goals by quarter / half-year / year, spending log, charts, JSON save & load, 6 themes (3 bright / 3 dark). A rough guide, not financial advice | [tools/forecast](https://meridibrand.com/tools/forecast/) |
 
 ## Privacy
-No ads, no sign-up, no tracking cookies. Nothing you type, paste or roll leaves your browser (a Split share link only goes to whoever you send it to — nothing is stored on a server). Your records in Punch and Days are saved on this device only. We only count page views with [GoatCounter](https://www.goatcounter.com/).
+No ads, no sign-up, no tracking cookies. Nothing you type, paste or roll leaves your browser (a Split share link only goes to whoever you send it to — nothing is stored on a server). Your records in Punch, Days and Forecast are saved on this device only. We only count page views with [GoatCounter](https://www.goatcounter.com/).
 
 ## Feedback
 This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discussions](https://github.com/meridi-support/meridi-square/discussions) (日本語でも OK)
@@ -32,12 +33,18 @@ This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discu
 📅 [MeridiMeet](https://meridibrand.com/meet/) · 🐾 [MeridiLingo](https://meridibrand.com/lingo/) · 💻 [MeridiSync](https://meridibrand.com/sync/) · 🌌 [MeridiStars](https://meridibrand.com/stars/) · ☁️ [MeridiSkies](https://meridibrand.com/skies/) · 🪨 [MeridiGround](https://meridibrand.com/ground/) · 🌊 [MeridiDepths](https://meridibrand.com/depths/) · 🎮 [MeridiPlay](https://meridibrand.com/play/) · 🧮 [MeridiConvert](https://meridibrand.com/convert/)
 
 ## Changelog
-### 📝 README update — 2026-12-10
-- Added 📇 Punch and 📅 Days to the tool list (they were missing)
-- Added the v1.2.0 (Punch) and v1.3.0 (Days) changelog entries
-- The MeridiSync link now goes to meridibrand.com/sync/; added ☁️ MeridiSkies to "Other tools"
-- Privacy now says Punch and Days keep records on this device only
-- Added a line that each tool was built from real-life experience, together with AI
+### 🧰 v1.4.0 — 2026-12-15
+- 🌤 Added: **Forecast** (`tools/forecast/`) — your payments and the money you'll have left, like a weather forecast
+  - Several payees at once, and the month everything is paid off
+  - 🚩 A red line you want to keep, with a warning when you might go below it
+  - 🎯 Savings goals by quarter / half-year / year
+  - 📝 Spending log, charts, 💾 JSON save & load
+  - 🎨 6 themes in a 3×2 grid (☀️ Kaisei · 🍵 Yasashii · 🌿 Shinryoku / 🌙 Hoshiakari · 🌇 Yugure · ✨ Hotarubi)
+  - A rough guide, not financial advice; saved on this device only
+- 🎨 Menu: 6 themes too, shared with Forecast (your choice carries over); bigger buttons (48px+), keyboard friendly
+- 📝 README: added 📇 Punch and 📅 Days to the tool list (they were missing)
+- 📝 README: the MeridiSync link now goes to meridibrand.com/sync/; added ☁️ MeridiSkies to "Other tools"
+- 📝 README: Privacy now says Punch, Days and Forecast keep records on this device only
 
 ### 🧰 v1.3.0 — 2026-11-27
 - 📅 Added tool #8: **Days v1.0.0** (`tools/days/`) — anniversaries & countdowns
