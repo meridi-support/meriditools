@@ -14,7 +14,7 @@ Each tool was built from real-life experience, together with AI, through a lot o
 | 💸 **Split Bill & Tip** / 割り勘・精算＆チップ | Quick split (amount ÷ people), round up to 10 / 100 / 500 / 1,000, tick off who has paid, who owes whom in the fewest payments, tipping guide for 13 countries/regions, share link, print — great for year-end parties (忘年会・飲み会の幹事に) | [tools/split](https://meridibrand.com/tools/split/) |
 | 📇 **Punch** / 勤怠と時給計算 | Log shifts on a calendar (start / end / break, or total hours), overnight shifts, saved shift presets, plan → ✅ one-tap confirm, up to 8 workplaces, 32 currencies, 🇯🇵 Japan's legal premiums (night / overtime / holiday) or ✏️ your own rules, "if I keep working like this" outlook, ⚖️ compare with a new job offer, CSV | [tools/punch](https://meridibrand.com/tools/punch/) |
 | 🌤 **Forecast** / 手元のお金の見通し | Your payments and the money you'll have left, like a weather forecast — several payees at once, the month everything is paid off, a red line you want to keep, savings goals by quarter / half-year / year, spending log, charts, JSON save & load, 6 themes (3 bright / 3 dark). A rough guide, not financial advice | [tools/forecast](https://meridibrand.com/tools/forecast/) |
-| ⏱ **Timer & Scoreboard** | Six looks (F1, ice hockey, basketball, track, flip clock, hourglass), countdown, lap stopwatch, Tabata / HIIT / boxing intervals, two-team scoreboard | [tools/timer](https://meridibrand.com/tools/timer/) |
+| ⏱ **Timer & Scoreboard** | Six looks (F1, ice hockey, basketball, track, flip clock, hourglass), countdown, lap stopwatch, Tabata / HIIT / boxing intervals, two-team scoreboard, a realistic ⏳ hourglass, 📌 keep settings visible while running, 🎨 6 themes | [tools/timer](https://meridibrand.com/tools/timer/) |
 | 📅 **Days** / 記念日・カウントダウン | 6 tabs — ⏳ Countdown, 💞 Anniversary (milestones & yearly), 🐾 Our pet (age in human years, rough guide), 🌈 Memorial days, 🔢 Days between (weekdays), 🎌 Japanese era, age & zodiac; 📅 .ics export with yearly / monthly repeats; 🎨 6 themes | [tools/days](https://meridibrand.com/tools/days/) |
 | 🎲 **TRPG Dice Roller** | Dice notation (2d6+3, 4d6kh3, 3d6!, 5d10>=8, 4dF), 3D rolling d6, live probability chart, Call of Cthulhu 7e skill rolls, D&D advantage / DC, ability scores, macros, history | [tools/dice](https://meridibrand.com/tools/dice/) |
 | ✂️ **Text Cleaner** | Full-width ⇔ half-width, address clean-up, find & remove invisible characters (ZWSP, BOM, smart quotes), PDF line breaks, accents & Unicode normalization, regex replace, character counter | [tools/text](https://meridibrand.com/tools/text/) |
@@ -33,6 +33,12 @@ This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discu
 📅 [MeridiMeet](https://meridibrand.com/meet/) · 🐾 [MeridiLingo](https://meridibrand.com/lingo/) · 💻 [MeridiSync](https://meridibrand.com/sync/) · 🌌 [MeridiStars](https://meridibrand.com/stars/) · ☁️ [MeridiSkies](https://meridibrand.com/skies/) · 🪨 [MeridiGround](https://meridibrand.com/ground/) · 🌊 [MeridiDepths](https://meridibrand.com/depths/) · 🎮 [MeridiPlay](https://meridibrand.com/play/) · 🧮 [MeridiConvert](https://meridibrand.com/convert/)
 
 ## Changelog
+### ⏱ Timer v1.0.1 — 2026-12-16
+- 🔧 Fixed: scoreboard names and − ＋ buttons were cut off at the top; everything now fits between the header and the settings
+- ⏳ New: a realistic hourglass (funnel, thin stream, mound, smooth flip on reset)
+- ⏸ New: big Pause / Reset (and Lap) buttons stay visible while running; 📌 option to keep the settings on screen
+- 🎨 New: 6 themes, shared with the menu, Forecast and Days
+
 ### 🧰 v1.4.1 — 2026-12-16
 - 🗂 Changed: tools are grouped by kind, three in a row — 💰 Split · Punch · Forecast / ⏰ Timer · Days · Dice / 🔒 Text · QR · Photo
 - 🎨 Days v1.1.0: 6 themes (☀️ Clear Sky · 🍵 Gentle · 🌿 Fresh Green / 🌙 Starlight · 🌇 Dusk · ✨ Firefly), shared with the menu and Forecast
