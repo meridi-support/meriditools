@@ -16,13 +16,14 @@ Each tool was built from real-life experience, together with AI, through a lot o
 | 🌤 **Forecast** / 手元のお金の見通し | Your payments and the money you'll have left, like a weather forecast — several payees at once, the month everything is paid off, a red line you want to keep, savings goals by quarter / half-year / year, spending log, charts, JSON save & load, 6 themes (3 bright / 3 dark). A rough guide, not financial advice | [tools/forecast](https://meridibrand.com/tools/forecast/) |
 | ⏱ **Timer & Scoreboard** | Six looks (F1, ice hockey, basketball, track, flip clock, hourglass), countdown, lap stopwatch, Tabata / HIIT / boxing intervals, two-team scoreboard, a realistic ⏳ hourglass, 📌 keep settings visible while running, 🎨 6 themes | [tools/timer](https://meridibrand.com/tools/timer/) |
 | 📅 **Days** / 記念日・カウントダウン | 6 tabs — ⏳ Countdown, 💞 Anniversary (milestones & yearly), 🐾 Our pet (age in human years, rough guide), 🌈 Memorial days, 🔢 Days between (weekdays), 🎌 Japanese era, age & zodiac; 📅 .ics export with yearly / monthly repeats; 🎨 6 themes | [tools/days](https://meridibrand.com/tools/days/) |
+| 🍅 **MeridiFocus** / 集中タイマーと1日の記録 | 25-minute focus / 5-minute break timer (long break after 4 rounds), 📝 To do / 🔨 Doing / ✅ Done cards with big → buttons, a day log that records what you did and for how long, one-tap meal / break logs, timeline, JSON save & load, CSV export, 2 columns on wide screens, 6 themes (Japanese only for now) | [tools/focus](https://meridibrand.com/tools/focus/) |
 | 🎲 **TRPG Dice Roller** | Dice notation (2d6+3, 4d6kh3, 3d6!, 5d10>=8, 4dF), 3D rolling d6, live probability chart, Call of Cthulhu 7e skill rolls, D&D advantage / DC, ability scores, macros, history | [tools/dice](https://meridibrand.com/tools/dice/) |
 | ✂️ **Text Cleaner** | Full-width ⇔ half-width, address clean-up, find & remove invisible characters (ZWSP, BOM, smart quotes), PDF line breaks, accents & Unicode normalization, regex replace, character counter | [tools/text](https://meridibrand.com/tools/text/) |
 | 🔳 **QR Code Maker** | Direct QR codes that never expire — URL, text, Wi-Fi, contact, email, phone, SMS; colours, rounded dots, a 🐾 in the middle; PNG & SVG | [tools/qr](https://meridibrand.com/tools/qr/) |
 | 📍 **Photo Location Remover** | See GPS location, date, camera, owner name & serials hidden in photos, then remove them without losing quality — nothing is uploaded | [tools/photo](https://meridibrand.com/tools/photo/) |
 
 ## Privacy
-No ads, no sign-up, no tracking cookies. Nothing you type, paste or roll leaves your browser (a Split share link only goes to whoever you send it to — nothing is stored on a server). Your records in Punch, Days and Forecast are saved on this device only. We only count page views with [GoatCounter](https://www.goatcounter.com/).
+No ads, no sign-up, no tracking cookies. Nothing you type, paste or roll leaves your browser (a Split share link only goes to whoever you send it to — nothing is stored on a server). Your records in Punch, Days, Forecast and MeridiFocus are saved on this device only. We only count page views with [GoatCounter](https://www.goatcounter.com/).
 
 ## Feedback
 This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discussions](https://github.com/meridi-support/meridi-square/discussions) (日本語でも OK)
@@ -33,6 +34,11 @@ This toolbox grows with you — ideas, TRPG rules, anything awkward: 💬 [Discu
 📅 [MeridiMeet](https://meridibrand.com/meet/) · 🐾 [MeridiLingo](https://meridibrand.com/lingo/) · 💻 [MeridiSync](https://meridibrand.com/sync/) · 🌌 [MeridiStars](https://meridibrand.com/stars/) · ☁️ [MeridiSkies](https://meridibrand.com/skies/) · 🪨 [MeridiGround](https://meridibrand.com/ground/) · 🌊 [MeridiDepths](https://meridibrand.com/depths/) · 🎮 [MeridiPlay](https://meridibrand.com/play/) · 🧮 [MeridiConvert](https://meridibrand.com/convert/)
 
 ## Changelog
+### 🧰 v1.5.0 — 2026-12-23
+- 🍅 Added tool #10: **MeridiFocus v1.0.0** (`tools/focus/`) — a focus timer with task cards and a day log<br>
+- ⏰ The time & play row now has four tools: Timer · Days · MeridiFocus · Dice<br>
+- 📝 README: Privacy now includes MeridiFocus
+
 ### ⏱ Timer v1.0.1 — 2026-12-16
 - 🔧 Fixed: scoreboard names and − ＋ buttons were cut off at the top; everything now fits between the header and the settings
 - ⏳ New: a realistic hourglass (funnel, thin stream, mound, smooth flip on reset)
